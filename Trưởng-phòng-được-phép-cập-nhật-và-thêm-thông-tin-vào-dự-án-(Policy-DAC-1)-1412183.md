@@ -9,4 +9,4 @@
 ```connect OwnerDB/OwnerDB;```
 ```select * from Project```
 	 ```where Project_id = 1;```
-1. Hình Demo
+2. Hình Demo
