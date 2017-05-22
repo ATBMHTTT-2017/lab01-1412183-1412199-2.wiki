@@ -9,3 +9,4 @@
 	`    execute IMMEDIATE 'GRANT depart_chief to ' || chief.depart_chief;`
 `    END LOOP;`
 `    END;`
+## Làm tương tự cho trưởng chi nhánh, trưởng dự án và nhân viên thường
