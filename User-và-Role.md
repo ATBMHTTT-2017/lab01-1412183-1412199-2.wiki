@@ -16,3 +16,12 @@
 `CREATE USER GD003 IDENTIFIED BY "DIRECTOR";`
 `CREATE USER GD004 IDENTIFIED BY "DIRECTOR";`
 `CREATE USER GD005 IDENTIFIED BY "DIRECTOR";`
+## Grant ROLE thực hiện tương tự
+`CREATE ROLE Project_Leader;`
+`--GRANT ... to Project_Leader;`
+`BEGIN`
+`FOR ldr  in (select Project_leader from Project)`
+`LOOP`
+	`execute IMMEDIATE 'GRANT Project_Leader to ' || ldr.Project_leader;`
+`END LOOP;`
+`END;`
