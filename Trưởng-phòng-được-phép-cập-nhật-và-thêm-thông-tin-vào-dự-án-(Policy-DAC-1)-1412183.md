@@ -1,4 +1,5 @@
 1. Code
+
 **Grant quyền update và insert trên bảng Project(của user OwnerDB) cho role trưởng phòng**
 ```GRANT UPDATE, INSERT ON Project to depart_chief;```
 ```update OwnerDB.Project ```
