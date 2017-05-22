@@ -8,4 +8,5 @@
 ### # 5. Nhân viên bình thường được phép xem thông tin nhân viên trong phòng của mình, chỉ được xem lương của bản thân (Policy-VPD-1)
 ### # 6. Trưởng dự án chỉ được phép đọc, ghi thông tin chi tiêu của dự án mình quản lý (Policy-VPD-2)
 ### # 7. Trưởng phòng chỉ được phép đọc thông tin chi tiêu của dự án trong phòng ban mình quản lý (Policy-VPD-3)
+### # 8. Tạo các component OLS
 
